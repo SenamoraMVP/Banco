@@ -53,3 +53,4 @@ A estrutura de dados é composta por 7 arquivos de script SQL:
 
 * **`senamora_preferencias.sql`**  
   Script SQL para armazenamento das configurações e preferências de perfil/busca dos usuários.
+  \\\\\\\\
